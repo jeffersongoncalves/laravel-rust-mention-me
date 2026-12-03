@@ -2,6 +2,10 @@
 
 # Laravel Rust Mention Me
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-mention-me?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-mention-me/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-mention-me/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-mention-me/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-mention-me?style=flat-square)](LICENSE.md)
+
 [Mention Me](https://www.mention-me.com) referral API client for [Laravel for Rust](https://laravel.com/rust): referrer offers, referrals, share links, rewards and referees. Built on the framework's HTTP client — `laravel::http::client::fake()` works in your tests.
 
 Rust port of [jeffersongoncalves/laravel-mention-me](https://github.com/jeffersongoncalves/laravel-mention-me).
