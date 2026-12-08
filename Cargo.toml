@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-mention-me"
+name = "jeffersongoncalves-laravel-rust-mention-me"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Mention Me referral API client (offers, referrals, rewards, refer
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-mention-me"
 keywords = ["laravel", "mention-me", "referrals", "api-client"]
+
+[lib]
+name = "laravel_rust_mention_me"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
