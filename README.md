@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-mention-me](https://github.com/jefferso
 
 ```toml
 [dependencies]
-laravel-rust-mention-me = { git = "https://github.com/jeffersongoncalves/laravel-rust-mention-me" }
+laravel-rust-mention-me = "0.2"
 ```
 
 ```rust
