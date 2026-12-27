@@ -62,8 +62,7 @@ async fn errors_carry_the_message() {
 
 #[tokio::test]
 async fn provider_registers_the_client() {
-    let mut env = Env::default();
-    env.set(vec![(
+    let env = Env::from_iter::<Vec<(String, String)>>(vec![(
         "MENTIONME_BASE_URL".into(),
         "http://mm.test/api".into(),
     )]);
